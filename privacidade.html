@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-pt="Privacidade do Sudobloku" data-en="Sudobloku privacy">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacidade do Sudobloku</title>
+<meta name="description" content="Política de privacidade do jogo Sudobloku.">
+<link rel="stylesheet" href="estilo.css">
+<script>
+(function(){var h=document.documentElement,q=new URLSearchParams(location.search).get('lang'),s=null;try{s=localStorage.getItem('lang')}catch(e){}
+function set(l){h.lang=l;document.title=h.dataset[l==='en'?'en':'pt'];var b=document.getElementById('lang');if(b){b.textContent=l==='en'?'Português':'English';b.lang=l==='en'?'pt':'en-US'}}
+var l=q||s||((navigator.language||'pt').slice(0,2)==='pt'?'pt-BR':'en');l=l.slice(0,2)==='pt'?'pt-BR':'en';set(l);
+addEventListener('DOMContentLoaded',function(){set(l);document.getElementById('lang').onclick=function(){l=l==='en'?'pt-BR':'en';set(l);try{localStorage.setItem('lang',l)}catch(e){}}})})()
+</script>
+</head>
+<body>
+<header><a href="index.html">Sudobloku</a><button id="lang" type="button">English</button></header>
+<main class="doc"><h1 lang="pt-BR">Política de privacidade</h1><h1 lang="en">Privacy policy</h1>
+<p class="soft" lang="pt-BR">Última atualização: 29 de dezembro de 2026.</p><p class="soft" lang="en">Last updated: December 29, 2026.</p>
+<p lang="pt-BR">O Sudobloku não tem conta, anúncios nem rastreamento. Não pedimos seu nome nem seu e-mail.</p><p lang="en">Sudobloku has no accounts, ads or tracking. We don’t ask for your name or email.</p>
+<h2 lang="pt-BR">O que fica no seu aparelho</h2><h2 lang="en">What stays on your device</h2>
+<p lang="pt-BR">Suas partidas, seus recordes e seus ajustes. O sensor de movimento serve só para mover a luz dos blocos, e o acesso às fotos, só para salvar a imagem que você escolher.</p><p lang="en">Your games, best scores and settings. The motion sensor is used only to move the light on the blocks, and photo access only to save an image you choose.</p>
+<h2 lang="pt-BR">Estatísticas de uso</h2><h2 lang="en">Usage statistics</h2>
+<p lang="pt-BR">O jogo não envia estatísticas de uso e não coleta dados. Se isso mudar, esta política será atualizada antes.</p><p lang="en">The game doesn’t send usage statistics or collect data. If that changes, this policy will be updated first.</p>
+<h2 lang="pt-BR">Game Center</h2><h2 lang="en">Game Center</h2>
+<p lang="pt-BR">Se você entrou no Game Center, suas pontuações vão para a Apple e aparecem no ranking, conforme a <a href="https://www.apple.com/legal/privacy/">política de privacidade da Apple</a>.</p><p lang="en">If you’re signed in to Game Center, your scores go to Apple and appear on the leaderboard, under <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a>.</p>
+<h2 lang="pt-BR">Contato</h2><h2 lang="en">Contact</h2>
+<p lang="pt-BR">Dúvidas ou pedidos sobre seus dados: <a href="mailto:suporte@sudobloku.com?subject=Sudobloku">suporte@sudobloku.com</a>.</p><p lang="en">Questions or requests about your data: <a href="mailto:suporte@sudobloku.com?subject=Sudobloku">suporte@sudobloku.com</a>.</p>
+</main>
+<footer><a href="index.html" lang="pt-BR">Início</a><a href="index.html" lang="en">Home</a>
+<a href="suporte.html" lang="pt-BR">Suporte</a><a href="suporte.html" lang="en">Support</a>
+<a href="privacidade.html" lang="pt-BR">Privacidade</a><a href="privacidade.html" lang="en">Privacy</a>
+</footer>
+</body>
+</html>
